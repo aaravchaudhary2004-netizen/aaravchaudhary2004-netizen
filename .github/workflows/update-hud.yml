@@ -1,4 +1,4 @@
-﻿name: Update HUD Telemetry
+﻿name: Update Cyber HUD Telemetry
 on:
   schedule:
     - cron: '0 0 * * *'
@@ -8,18 +8,28 @@ permissions:
   contents: write
 
 jobs:
-  build-3d-contrib:
+  update-telemetry:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: yoshi389111/github-profile-3d-contrib@0.7.1
+
+      - name: Generate 3D Isometric Skyline
+        uses: yoshi389111/github-profile-3d-contrib@0.7.1
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           USERNAME: aaravchaudhary2004-netizen
-      - name: Commit & Push 3D Grid
+
+      - name: Generate Neon Contribution Snake
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: aaravchaudhary2004-netizen
+          outputs: |
+            assets/github-snake-dark.svg?palette=github-dark&color_snake=#00F0FF&color_dots=#0d1117,#0e4429,#006d32,#26a641,#00FF9D
+
+      - name: Commit & Push HUD Assets
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add profile-3d-contrib/*
-          git commit -m "chore: update 3D telemetry grid" || exit 0
+          git add profile-3d-contrib/* assets/*
+          git commit -m "chore(hud): sync 3D skyline and neural snake" || exit 0
           git push

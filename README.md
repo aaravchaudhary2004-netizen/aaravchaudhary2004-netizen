@@ -1,29 +1,30 @@
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050816,50:0f172a,100:00f5d4&height=210&section=header&text=AARAV%20CHAUDHARY&fontSize=44&fontColor=00f5d4&fontAlignY=38&desc=AI%20SYSTEMS%20%7C%20AUTONOMOUS%20MEDIA%20%7C%20SPATIAL-TEMPORAL%20ML&descAlignY=60&descSize=15&descColor=94a3b8&animation=fadeIn" width="100%" />
-
-<a href="https://github.com/aaravchaudhary2004-netizen">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=2800&pause=900&color=00F5D4&center=true&vCenter=true&multiline=false&width=780&height=36&lines=%3E+INITIALIZING+NEURAL+%26+MEDIA+PIPELINES...;%3E+BUILDING+TOM+%E2%80%94+LOCAL-FIRST+AI+ASSISTANT;%3E+GRAPH+NEURAL+NETWORKS+%26+SPATIAL-TEMPORAL+FORECASTING;%3E+AUTOMATED+MULTIMODAL+VIDEO-TO-SHORTS+ENGINE" alt="Typing Telemetry" />
-</a>
-
-<p>
-  <img src="https://img.shields.io/badge/B.Tech_IT-DIT_University-0f172a?style=for-the-badge&logo=academia&logoColor=00f5d4" />
-  <img src="https://img.shields.io/badge/Focus-AI_%26_Automation-0f172a?style=for-the-badge&logo=openai&logoColor=38bdf8" />
-  <img src="https://img.shields.io/badge/Status-Online-0f172a?style=for-the-badge&logo=statuspage&logoColor=00f5d4" />
-</p>
-
-</div>
-
+﻿<div align="center"><img src="./assets/cyber-hud.svg" alt="Aarav Chaudhary Cyber HUD" width="100%" /></div>
+<br/>
+<div align="center"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2800&pause=1000&color=00F0FF&center=true&vCenter=true&width=820&lines=%3E+INITIALIZING+NEURAL+WORKSPACE...;%3E+BUILDING+TOM+%E2%80%94+LOCAL-FIRST+WINDOWS%2FiOS+AI+AGENT;%3E+ENGINEERED+SPATIO-TEMPORAL+GNNs+%40+IIT+ROORKEE;%3E+AUTOMATING+4K+60FPS+GENAI+VIDEO+PIPELINES" alt="Typing HUD" /></div>
 ---
-
-### `01 // SYSTEM_OVERVIEW`
-
+### `01 // SYSTEM_MANIFEST`
 ```yaml
-operator: "Aarav Chaudhary"
-handle: "@aaravchaudhary2004-netizen"
-location: "Uttarakhand, India"
-education: "B.Tech in Information Technology — DIT University"
-primary_directives:
-  - "End-to-end multimodal AI video & short-form automation pipelines"
-  - "Spatial-temporal Graph Neural Networks (GAT / GraphSAGE) for flood forecasting"
-  - "Local-first personal AI infrastructure & constraint-satisfaction solvers"
+OPERATOR:       Aarav Chaudhary
+CLEARANCE:      B.Tech IT (Final Year) // DIT University
+RESEARCH_LOG:   IIT Roorkee - Geospatial ML & Riverine Flood GNNs
+PRIMARY_NODES:  Windows Workstation | Tailscale Mesh | iOS Bridge
+CORE_STACK:     Python | PyTorch | Graph Neural Networks | Google GenAI | MediaPipe | FFmpeg
+```
+---
+### `02 // ACTIVE_DEPLOYMENTS`
+| MODULE ID | CODENAME | ARCHITECTURE & TELEMETRY | STATUS |
+| :--- | :--- | :--- | :--- |
+| **`SYS-01`** | [**`TOM-AI-OS`**](https://github.com/aaravchaudhary2004-netizen) | Local-first autonomous personal AI assistant bridging Windows & iPhone over Tailscale with webcam presence detection and automated mail/media ops | `ACTIVE` |
+| **`SYS-02`** | [**`ai-video-to-shorts`**](https://github.com/aaravchaudhary2004-netizen/ai-video-to-shorts) | End-to-end GenAI video extraction pipeline (`yt-dlp` -> `Gemini` highlight scoring -> `MediaPipe` face tracking -> `FFmpeg` 9:16 vertical render) | `ONLINE` |
+| **`SYS-03`** | [**`ChronoSolver-AI`**](https://github.com/aaravchaudhary2004-netizen) | Constraint Satisfaction Problem (CSP) scheduling engine using Backtracking Search, Forward Checking & MRV heuristics | `DEPLOYED` |
+| **`SYS-04`** | **`Brahmaputra-Flood-GNN`** | Multi-Modal Spatial-Temporal AI framework (`GAT` + `GraphSAGE` + Sentinel satellite telemetry) for urban & riverine flood forecasting | `ARCHIVED` |
+---
+### `03 // NEURAL_GRID_TELEMETRY`
+<div align="center"><img src="./assets/github-snake-dark.svg" alt="Neural Contribution Snake" width="100%" /></div>
+<br/>
+<div align="center"><img src="./profile-3d-contrib/profile-night-rainbow.svg" alt="3D Isometric Contribution Skyline" width="100%" /></div>
+---
+### `04 // COMPUTE_METRICS`
+<div align="center"><img height="165" src="https://github-readme-stats.vercel.app/api?username=aaravchaudhary2004-netizen&show_icons=true&bg_color=050811&title_color=00F0FF&icon_color=00FF9D&text_color=CBD5E1&border_color=00F0FF33&hide_border=false" /> <img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=aaravchaudhary2004-netizen&background=050811&border=00F0FF33&stroke=00F0FF33&ring=00F0FF&fire=00FF9D&currStreakNum=F8FAFC&sideNums=F8FAFC&currStreakLabel=00F0FF&sideLabels=94A3B8&dates=64748B" /></div>
+<br/>
+<div align="center"><img src="https://github-readme-activity-graph.vercel.app/graph?username=aaravchaudhary2004-netizen&bg_color=050811&color=00F0FF&line=7000FF&point=00FF9D&area=true&hide_border=false&border_color=00F0FF33" width="100%" /></div>
