@@ -1,13 +1,3 @@
-﻿<div align="center">
-  <img src="./assets/repo-banner.svg" alt="Cyberpunk HUD Banner" width="100%" />
-</div>
-
-## Pipeline Architecture
-
-- **Ingestion & Sync:** Local-first node orchestration and state sync
-- **Inference & Processing:** Automated execution pipeline
-- **Telemetry HUD:** Real-time SVG metrics and status rendering
-
 <div align="center">
   <img src="./assets/cyber-hud.svg" alt="Aarav Chaudhary Cyber HUD" width="100%" />
 </div>
